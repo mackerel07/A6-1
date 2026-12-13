@@ -1,0 +1,4 @@
+baseline: train loss=0.0007, test loss=1.3644, train acc=100.00%, test acc=69.73% (seeds=[42, 43, 44])
+l2      : train loss=0.1061, test loss=0.5772, train acc=100.00%, test acc=71.63% (seeds=[42, 43, 44])
+dropout : train loss=0.0009, test loss=1.3918, train acc=100.00%, test acc=70.93% (seeds=[42, 43, 44])
+both    : train loss=0.1132, test loss=0.5688, train acc=100.00%, test acc=72.33% (seeds=[42, 43, 44])

@@ -1,0 +1,2 @@
+zero  : epoch0=0.693147, epoch5=0.693147, epoch50=0.693147, epoch100=0.693147, accuracy=50.00%, first success=None, p=[0.5 0.5 0.5 0.5]
+PASS: Zero loss unchanged throughout all 100 updates.

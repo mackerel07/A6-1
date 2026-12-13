@@ -1,0 +1,15 @@
+PASS shared node / repeated backward / leaf accumulation
+PASS non-scalar upstream gradient
+PASS SGD
+PASS Adam two steps / moments / bias correction
+PASS L2 coupled weight decay
+PASS four initialization variances
+PASS inverted Dropout forward/backward/eval
+PASS stable losses at extreme logits
+PASS IDX/gzip/CSV parser and mini-batch last remainder
+Synthetic MNIST-shaped smoke (NOT real MNIST):
+Epoch 1: steps=8, train loss=1.945237, test loss=1.152525, test accuracy=40/40 (100.00%)
+Train=0.0021s, test=0.0001s
+Epoch 2: steps=8, train loss=0.375948, test loss=0.102596, test accuracy=40/40 (100.00%)
+Train=0.0020s, test=0.0001s
+PASS synthetic MLP training pipeline

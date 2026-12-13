@@ -1,0 +1,29 @@
+[PASS] add                      n=  8 max_rel=1.438e-11 max_abs=1.150e-11 near_zero=0
+[PASS] sub                      n=  8 max_rel=7.439e-12 max_abs=5.951e-12 near_zero=0
+[PASS] mul                      n=  8 max_rel=3.188e-11 max_abs=2.062e-11 near_zero=0
+[PASS] div                      n=  8 max_rel=9.626e-11 max_abs=1.100e-10 near_zero=0
+[PASS] reverse sub/div          n=  8 max_rel=1.365e-10 max_abs=9.100e-10 near_zero=0
+[PASS] matmul                   n=  8 max_rel=8.183e-10 max_abs=2.415e-11 near_zero=0
+[PASS] shared paths             n=  4 max_rel=1.893e-11 max_abs=1.060e-09 near_zero=0
+[PASS] broadcast add/mul/div    n= 15 max_rel=6.770e-11 max_abs=8.590e-10 near_zero=0
+[PASS] scalar broadcast         n=  7 max_rel=3.259e-11 max_abs=2.060e-11 near_zero=0
+[PASS] vector @ matrix          n=  9 max_rel=1.646e-11 max_abs=1.323e-11 near_zero=0
+[PASS] matrix @ vector          n=  6 max_rel=1.438e-11 max_abs=6.326e-12 near_zero=0
+[PASS] vector dot               n=  2 max_rel=4.285e-12 max_abs=1.885e-11 near_zero=0
+[PASS] batched matmul           n= 18 max_rel=3.573e-11 max_abs=5.184e-11 near_zero=0
+[PASS] sum/mean/reshape         n= 12 max_rel=2.136e-11 max_abs=2.599e-10 near_zero=0
+[PASS] exp/log/pow              n=  4 max_rel=2.257e-11 max_abs=1.015e-10 near_zero=0
+[PASS] ReLU                     n=  6 max_rel=1.338e-11 max_abs=1.070e-11 near_zero=2
+[PASS] Sigmoid                  n=  6 max_rel=2.062e-11 max_abs=1.765e-12 near_zero=0
+[PASS] Softmax                  n=  6 max_rel=7.616e-10 max_abs=9.794e-12 near_zero=0
+[PASS] Tanh                     n=  6 max_rel=2.227e-11 max_abs=1.158e-11 near_zero=0
+[PASS] LeakyReLU                n=  6 max_rel=2.632e-10 max_abs=1.867e-11 near_zero=0
+[PASS] ELU                      n=  6 max_rel=1.338e-11 max_abs=1.070e-11 near_zero=0
+[PASS] Softmax(axis=0)          n=  6 max_rel=2.002e-11 max_abs=6.851e-12 near_zero=0
+[PASS] Dropout fixed mask       n=  6 max_rel=1.060e-11 max_abs=2.168e-11 near_zero=0
+[PASS] Linear input/W/b         n= 14 max_rel=1.927e-11 max_abs=2.018e-11 near_zero=0
+[PASS] MSE                      n=  6 max_rel=1.438e-11 max_abs=4.167e-12 near_zero=0
+[PASS] BCE logits               n=  6 max_rel=4.336e-11 max_abs=4.795e-12 near_zero=0
+[PASS] CE logits                n=  6 max_rel=9.816e-11 max_abs=5.928e-12 near_zero=0
+[PASS] MLP end-to-end           n= 32 max_rel=1.351e-10 max_abs=5.705e-12 near_zero=6
+All 28 checks passed; 237 coordinates; maximum relative difference 8.183e-10; near-zero additional abs checks 8

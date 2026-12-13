@@ -1,0 +1,12 @@
+test_adam_per_tensor_history (tests.test_regression.Regression.test_adam_per_tensor_history) ... ok
+test_broadcast_shapes (tests.test_regression.Regression.test_broadcast_shapes) ... ok
+test_corrupt_idx_and_download (tests.test_regression.Regression.test_corrupt_idx_and_download) ... ok
+test_scalar_sum_and_zero_power (tests.test_regression.Regression.test_scalar_sum_and_zero_power) ... ok
+test_shared_once_then_fresh_graph (tests.test_regression.Regression.test_shared_once_then_fresh_graph) ... ok
+test_shuffle_pairing (tests.test_regression.Regression.test_shuffle_pairing) ... ok
+test_softmax_dense_jacobian_and_ce (tests.test_regression.Regression.test_softmax_dense_jacobian_and_ce) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.015s
+
+OK
